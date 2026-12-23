@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Saundarya Jha — Developer Portfolio
 
 A responsive personal developer portfolio built with React, Vite, semantic HTML, modern CSS and JavaScript. It includes a dark/light theme switcher, mobile navigation, smooth anchor navigation, project filters, responsive project previews, and accessible motion preferences.
@@ -78,3 +79,7 @@ For the simplest deployment, use Vercel or Netlify. GitHub Pages can also host V
 ## Accessibility and quality
 
 Semantic sections and landmarks, visible focus styles, skip navigation, descriptive link labels, keyboard-operable controls, `aria-pressed`/`aria-expanded` state, reduced-motion support, responsive layouts, and SEO metadata are included. This is a static frontend portfolio; no backend or server-side contact processing is configured.
+=======
+# personal-developer-portfolio
+My personal developer portfolio built with React
+>>>>>>> d3a8a147a6b7fa08beed6ba31563209fa0ff85b4
