@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+HEAD
 # Saundarya Jha — Developer Portfolio
 
 A responsive personal developer portfolio built with React, Vite, semantic HTML, modern CSS and JavaScript. It includes a dark/light theme switcher, mobile navigation, smooth anchor navigation, project filters, responsive project previews, and accessible motion preferences.
